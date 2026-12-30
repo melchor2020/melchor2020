@@ -58,7 +58,7 @@
 4. **`python-devops-toolkit`** — Scripts de básico a avanzado (parsers de logs, chequeo HTTP/TLS, backups DB, API FastAPI con IA).
 5. **`fullstack-php-bootstrap-portal`** — Aplicación web responsiva en PHP + Bootstrap 5 + SQL + Docker.
 6. **`delphi-c-systems-lab`** — Utilidades de red en Delphi 12.1 Athens y herramientas CLI en C con `Makefile`.
-7. **`android-rfid-iot-client`** — Cliente móvil Android (Delphi FMX / Android Studio) integrado a API REST y telemetría ESP32/Arduino.
+7. **`android-velocimetro-app-client`** — Cliente móvil Android para calcular la velocidad y mostrar un velocimetro (Delphi FMX / Android Studio) integrado a API REST de Acuweather para obtener la temperatura.
 
 ---
 
