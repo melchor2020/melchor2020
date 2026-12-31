@@ -16,6 +16,7 @@
   <br/>
   <p class="small text-secondary mb-0">
     <strong>ES:</strong> ¡Hola! Soy Melchor — Ingeniero Senior en Linux y SRE, llevando más de 26 años manteniendo servidores, redes y sistemas en producción felices y estables. Me encanta convertir incidentes caóticos en soluciones simples, automatizar tareas repetitivas con Bash y Python, y disfrutar de una buena observabilidad (Grafana, ELK, Splunk) y seguridad de redes. En mi laboratorio siempre estoy trasteando con Kubernetes, Terraform y automatización con IA. ¡Pasa, explora mis repos y conectemos!<br/>
+    <br/>
     <strong>EN:</strong> Hey there! I'm Melchor — a Senior Linux & SRE Engineer who's been keeping servers, networks, and production systems happy for 26+ years. I love turning chaotic incidents into calm solutions, automating repetitive toil with Bash & Python, and geeking out over observability (Grafana, ELK, Splunk) and network security. Currently exploring Kubernetes, Terraform & AI-assisted ops in my homelab. Pull up a chair, check out my repos, and let's connect!<br/>
   </p>
 </div>
