@@ -29,7 +29,7 @@
 
 ---
 
-## 📊 Impacto Comprobado / Proven Impact (ES / EN)
+## Impacto Comprobado / Proven Impact (ES / EN)
 
 | Métrica / Metric | Español | English | Contexto / Context |
 | :--- | :--- | :--- | :--- |
@@ -40,7 +40,7 @@
 
 ---
 
-## 🛠️ Stack Tecnológico / Tech Stack
+## Stack Tecnológico / Tech Stack
 
 - **IA & Automatización / AI & Automation:** `n8n`, Agentes Autónomos / AI Agents, LLMs (OpenAI, Gemini, Claude, Local), APIs REST/JSON
 - **Cloud, Contenedores & SRE:** `AWS`, `GCP`, `Azure`, `Docker`, `Docker Compose`, `Kubernetes`, `Terraform`, `Grafana`, `ELK Stack`, `Splunk`, `SolarWinds`
@@ -50,7 +50,7 @@
 
 ---
 
-## 🚀 Repositorios Clave / Featured Repositories
+## Repositorios Clave / Featured Repositories
 
 1. **`melchor2020.github.io`** — Página personal bilingüe (ES/EN) con HTML5 + Bootstrap 5 (mismo diseño listo para tu hosting propio, Cloudflare Pages o GitHub Pages).
 2. **`infra-docker-observability-stack`** — `docker-compose.yml` (Nginx, Grafana, Prometheus/ELK, PostgreSQL) + *papers* técnicos de HA, hardening Linux y reducción de MTTR.
@@ -62,14 +62,14 @@
 
 ---
 
-## 🌐 Despliegue Web y Demos / Hosting & Live Demos
+## Despliegue Web y Demos / Hosting & Live Demos
 
 - **Web Personal (ES/EN):** Usa el archivo `index.html` adjunto en tu **hosting propio**, en **GitHub Pages** o en **Cloudflare Pages**.
 - **Demos Locales en Vivo:** Expón entornos Docker, `n8n` o APIs de forma segura con **Cloudflare Tunnel** o **ngrok** durante entrevistas técnicas.
 
 ---
 
-## 🎓 Credenciales & Idiomas / Education & Languages
+## Credenciales & Idiomas / Education & Languages
 
 - **Licenciatura en Informática** — Universidad Mayor de San Andrés (UMSA)
 - **Certificaciones:** Check Point `CCSE`, Check Point `CCSA`, Formación `Cisco CCNA`
